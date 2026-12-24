@@ -1,0 +1,126 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    color: #222;
+    line-height: 1.6;
+}
+
+header, footer {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+button, .btn {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    cursor: pointer;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.hero {
+    text-align: center;
+    padding: 65px 15px;
+    background: #dbeafe;
+}
+
+.container {
+    background: white;
+    margin: 25px auto;
+    padding: 25px;
+    max-width: 900px;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #1d4ed8;
+    margin: 15px 0;
+}
+
+.cards {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #e5e7eb;
+    padding: 20px;
+    flex: 1;
+    min-width: 150px;
+    border-radius: 6px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+}
+
+th, td {
+    border: 1px solid #aaa;
+    padding: 10px;
+    text-align: left;
+}
+
+input, textarea {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin: 12px 0;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+
+textarea {
+    height: 100px;
+}
+
+.dark {
+    background: #111827;
+    color: white;
+}
+
+.dark .container,
+.dark .card {
+    background: #1f2937;
+    color: white;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+}
+
+@media print {
+    header, footer, button {
+        display: none;
+    }
+
+    body {
+        background: white;
+        color: black;
+    }
+}
